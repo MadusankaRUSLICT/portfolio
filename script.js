@@ -1,0 +1,5 @@
+// Simple form alert
+document.querySelector(".contact-form").addEventListener("submit", function(e) {
+  e.preventDefault();
+  alert("Thank you for your message! (Form not functional)");
+});
