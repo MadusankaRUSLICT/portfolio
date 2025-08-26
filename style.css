@@ -10,8 +10,10 @@
 
 body {
   line-height: 1.6;
-  background: url('assets/background.jpeg') no-repeat center center/cover;
+  background: url('assets/background.jpg') no-repeat center center/cover;
   color: #333;
+  background-size: cover;
+
  
 }
 
@@ -45,7 +47,7 @@ body {
   justify-content: space-between;
   padding: 3rem 2rem;
   min-height: 90vh;
-  color: #070000;
+  color: #f0cbcb;
 }
 
 .hero-text h1 {
@@ -106,7 +108,7 @@ body {
 }
 
 .project-card {
-  background: #fff;
+  background: #6aa0f1;
   padding: 20px;
   border-radius: 10px;
   box-shadow: 0 3px 6px rgba(0,0,0,0.1);
